@@ -89,7 +89,7 @@ and public comment.
 |---|---|
 | `profile.json` | **Source.** Element definitions, obligations, DataCite mappings, rules |
 | `vocabularies.json` | **Source.** Controlled vocabularies with permanent term codes and ERIC mappings |
-| [`constructs.json`](https://github.com/JLib271/humeta-library/blob/main/constructs.json) in the [HuMeta Instrument Library](https://github.com/stemedplus/humeta-library) | **Source.** The construct vocabulary (shared with the instrument library) |
+| [`constructs.json`](https://github.com/stemedplus/humeta-library/blob/main/constructs.json) in the [HuMeta Instrument Library](https://github.com/stemedplus/humeta-library) | **Source.** The construct vocabulary (shared with the instrument library) |
 | [`elements.md`](elements.md) | Readable reference for every element, rule, and vocabulary (generated) |
 | `schema/humeta-record.schema.json` | JSON Schema for records (generated) |
 | `crosswalks/datacite-4.7.csv` | Element-to-DataCite crosswalk (generated) |
@@ -246,7 +246,7 @@ to these elements should be made with Indigenous data governance experts.
 
 Vocabularies are in `vocabularies.json` and the construct vocabulary is in the
 HuMeta Instrument Library's
-[`constructs.json`](https://github.com/JLib271/humeta-library/blob/main/constructs.json). Rules for maintaining them:
+[`constructs.json`](https://github.com/stemedplus/humeta-library/blob/main/constructs.json). Rules for maintaining them:
 
 * Term codes are **permanent**. A code is never renamed or reused; a term that
   is no longer needed is marked deprecated in a later version.
