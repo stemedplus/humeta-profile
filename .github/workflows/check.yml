@@ -22,7 +22,7 @@ jobs:
           path: humeta-profile
       - uses: actions/checkout@v7
         with:
-          repository: JLib271/HuMeta
+          repository: stemedplus/HuMeta
           path: humeta
       - uses: actions/setup-python@v7
         with:
