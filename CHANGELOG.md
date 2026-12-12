@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 1.0.0-draft.5 (2026-12-11)
+
+* **Everything on stemedplus.** The profile, the HuMeta Portal, and the HuMeta
+  Library now live in the [stemedplus](https://github.com/stemedplus) GitHub
+  organization. Links, and the identifier URIs for vocabulary terms, the shared
+  construct and framework schemes, and the schemas (`$id`), now use
+  `github.com/stemedplus/...` and `stemedplus.github.io/...`. No records were
+  deposited with the old URIs.
+
 * **STEMEd+ disciplines, list version 7, now kept in stemedplus-theme.** The
   shared STEMEd+ discipline list moved to
   [stemedplus-theme](https://github.com/stemedplus/stemedplus-theme);
