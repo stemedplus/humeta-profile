@@ -311,8 +311,12 @@ SamplingProcedure (2.0.2) directly. Data collection methods map to DDI
 ModeOfCollection (5.0.1), time-related study designs to DDI TimeMethod
 (1.2.3), and source types to DDI GeneralDataFormat (2.0.3) and DataSourceType
 (1.0.2). The DDI vocabularies are published by the DDI Alliance under CC BY
-4.0. A DDI-Codebook export, for deposit at ICPSR, Dataverse and CESSDA
-archives, is planned for the Social Science module.
+4.0. The HuMeta Portal exports a study as DDI-Codebook 2.5, for deposit at
+ICPSR, Dataverse and CESSDA archives, and validates the output against the
+official schema. At the variable level each variable names the construct it
+measures as a `concept` from the HuMeta construct list, its ICPSR Subject
+Term where one applies, and a metadata code that is the same in every study
+using that construct, measure, item and target.
 
 ### ICPSR Metadata Schema
 

@@ -11,6 +11,8 @@
 * **DDI-Lifecycle 3.3.** A new aligned standard for 22 elements, including
   `study.constructs` with `c:Concept`. All DDI-Lifecycle alignments are marked
   `seeking_input` pending review by people who work with DDI-Lifecycle.
+* **README:** the DDI-Codebook 2.5 export is described as it is (the HuMeta
+  Portal already has it), not as planned.
 * No elements, vocabularies, or rules changed, so every draft.5 record stays
   valid.
 
