@@ -1,5 +1,6 @@
 element,module,label,obligation,term,match,status,note
 resource.title,core,Title,M,Title,exact,,
+resource.alternate_titles,core,Alternate titles,O,Alternate Titles,exact,,
 resource.creators,core,Creators,M,Principal Investigators,close,,ICPSR ranks principal investigators with an Order subfield.
 resource.publisher,core,Publisher,O,Distributors,related,,
 resource.publication_year,core,Publication year,O,,none,,
@@ -12,8 +13,8 @@ resource.license,core,License,R,License,exact,,
 resource.funding,core,Funding,O,Funding Sources,exact,,
 resource.collection_dates,core,Data collection dates,R,Collection Dates,exact,,
 resource.geography,core,Geographic coverage,R,Geographic Coverage Areas,close,,ICPSR records places with GeoNames.
-resource.related,core,Related resources,O,Preregistration,related,,A related resource that is the study's preregistration.
-resource.related,core,Related resources,O,Data Management Plan,related,,
+resource.related,core,Related resources,O,Preregistration,close,,A related resource whose resource_type is StudyRegistration.
+resource.related,core,Related resources,O,Data Management Plan,close,,A related resource whose resource_type is OutputManagementPlan.
 resource.related,core,Related resources,O,External Data Sources,related,,
 study.fields,core,Research field,M,ICPSR Subject Terms,related,,
 study.design.topic,core,Topic / content domain,R,Summary,related,,
@@ -61,6 +62,7 @@ study.care.local_contexts_labels,core,Local Contexts Labels and Notices,O,,none,
 social_science.kind_of_data,social_science,Kind of data,O,Data Source Types,related,,
 social_science.universe,social_science,Universe,O,Universe,exact,,
 social_science.geographic_unit,social_science,Smallest geographic unit,O,Smallest Geographic Unit,exact,,
+social_science.nationally_representative,social_science,Nationally representative sample,O,Nationally Representative Sample,exact,,
 social_science.response_rate,social_science,Response rate,O,Response Rates,exact,,
 social_science.weighting,social_science,Weighting,O,Weights,exact,,
 social_science.ddi_record,social_science,Full DDI documentation,O,,none,,
@@ -68,10 +70,8 @@ humanities.research_activities,humanities,Research activities,O,,none,,
 humanities.objects_of_study,humanities,"Works, creators, or objects studied",O,,none,,
 humanities.source_languages,humanities,Languages of the sources,O,,none,,
 humanities.editorial_standards,humanities,Editorial or encoding standards,O,,none,,
-,,,,Alternate Titles,none,,Other names or acronyms. Not yet in HuMeta.
 ,,,,JEL Classification Codes,none,,Economics subject codes; out of scope for HuMeta.
 ,,,,MeSH Terms,none,,Medical subject headings; out of scope for HuMeta.
-,,,,Nationally Representative Sample,none,,Not yet in HuMeta.
 ,,,,Sampling Note,none,,Free-text sampling detail; belongs in the study's full DDI record (social_science.ddi_record).
 ,,,,Variable Description,none,,Free-text list of key variables; HuMeta links variables to instruments and constructs in the study's measures and data dictionary instead.
 ,,,,Software Applications,none,,Describes the deposited files; set in the repository record.
