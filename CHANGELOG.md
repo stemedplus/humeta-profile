@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.0.0-draft.6 (2026-12-30)
+
 * **New optional elements, from the ICPSR alignment.**
   `resource.alternate_titles` (acronyms or short names; DataCite
   AlternativeTitle, Dublin Core alternative, ICPSR Alternate Titles) and
