@@ -5,6 +5,12 @@ resource.title,core,Title,schema.org,schema.org Dataset,name,exact,,,https://sch
 resource.title,core,Title,DDI-C,DDI-Codebook 2.5 (Data Documentation Initiative),titl,exact,,,https://ddialliance.org/Specification/DDI-Codebook/2.5/
 resource.title,core,Title,DDI-L,DDI-Lifecycle 3.3 (Data Documentation Initiative),r:Citation/r:Title,exact,seeking_input,,https://ddialliance.org/Specification/DDI-Lifecycle/3.3/
 resource.title,core,Title,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Title,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
+resource.alternate_titles,core,Alternate titles,DataCite,DataCite Metadata Schema 4.7,titles.title (titleType AlternativeTitle),exact,,,https://schema.datacite.org/
+resource.alternate_titles,core,Alternate titles,DC,Dublin Core (DCMI Metadata Terms),alternative,exact,,,https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+resource.alternate_titles,core,Alternate titles,schema.org,schema.org Dataset,alternateName,exact,,,https://schema.org/Dataset
+resource.alternate_titles,core,Alternate titles,DDI-C,DDI-Codebook 2.5 (Data Documentation Initiative),altTitl,exact,,,https://ddialliance.org/Specification/DDI-Codebook/2.5/
+resource.alternate_titles,core,Alternate titles,DDI-L,DDI-Lifecycle 3.3 (Data Documentation Initiative),r:Citation/r:AlternateTitle,exact,seeking_input,,https://ddialliance.org/Specification/DDI-Lifecycle/3.3/
+resource.alternate_titles,core,Alternate titles,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Alternate Titles,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 resource.creators,core,Creators,DataCite,DataCite Metadata Schema 4.7,creators,exact,,,https://schema.datacite.org/
 resource.creators,core,Creators,DC,Dublin Core (DCMI Metadata Terms),creator,exact,,,https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 resource.creators,core,Creators,schema.org,schema.org Dataset,creator,exact,,,https://schema.org/Dataset
@@ -78,8 +84,8 @@ resource.related,core,Related resources,DataCite,DataCite Metadata Schema 4.7,re
 resource.related,core,Related resources,DC,Dublin Core (DCMI Metadata Terms),relation,close,,,https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 resource.related,core,Related resources,schema.org,schema.org Dataset,citation,related,,,https://schema.org/Dataset
 resource.related,core,Related resources,DDI-L,DDI-Lifecycle 3.3 (Data Documentation Initiative),r:OtherMaterial,related,seeking_input,,https://ddialliance.org/Specification/DDI-Lifecycle/3.3/
-resource.related,core,Related resources,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Preregistration,related,,A related resource that is the study's preregistration.,https://icpsr.github.io/metadata/icpsr_metadata_schema/
-resource.related,core,Related resources,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Data Management Plan,related,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
+resource.related,core,Related resources,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Preregistration,close,,A related resource whose resource_type is StudyRegistration.,https://icpsr.github.io/metadata/icpsr_metadata_schema/
+resource.related,core,Related resources,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Data Management Plan,close,,A related resource whose resource_type is OutputManagementPlan.,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 resource.related,core,Related resources,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),External Data Sources,related,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 study.fields,core,Research field,HuMeta,HuMeta profile (element or vocabulary defined by this profile),research_field vocabulary,exact,,,https://github.com/stemedplus/humeta-profile/blob/main/README.md
 study.fields,core,Research field,OECD FOS,"OECD Fields of Science and Technology (FOS), as used by DataCite",category,exact,,,http://www.oecd.org/science/inno/38235147.pdf
@@ -238,6 +244,7 @@ social_science.universe,social_science,Universe,DDI-L,DDI-Lifecycle 3.3 (Data Do
 social_science.universe,social_science,Universe,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Universe,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 social_science.geographic_unit,social_science,Smallest geographic unit,DDI-C,DDI-Codebook 2.5 (Data Documentation Initiative),geogUnit,exact,,,https://ddialliance.org/Specification/DDI-Codebook/2.5/
 social_science.geographic_unit,social_science,Smallest geographic unit,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Smallest Geographic Unit,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
+social_science.nationally_representative,social_science,Nationally representative sample,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Nationally Representative Sample,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 social_science.response_rate,social_science,Response rate,DDI-C,DDI-Codebook 2.5 (Data Documentation Initiative),respRate,exact,,,https://ddialliance.org/Specification/DDI-Codebook/2.5/
 social_science.response_rate,social_science,Response rate,ICPSR,ICPSR Metadata Schema (updated 2026-12-14),Response Rates,exact,,,https://icpsr.github.io/metadata/icpsr_metadata_schema/
 social_science.weighting,social_science,Weighting,DDI-C,DDI-Codebook 2.5 (Data Documentation Initiative),weight,exact,,,https://ddialliance.org/Specification/DDI-Codebook/2.5/

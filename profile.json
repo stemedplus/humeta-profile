@@ -58,20 +58,12 @@
         "file": "icpsr.csv",
         "unmatched": [
           {
-            "term": "Alternate Titles",
-            "note": "Other names or acronyms. Not yet in HuMeta."
-          },
-          {
             "term": "JEL Classification Codes",
             "note": "Economics subject codes; out of scope for HuMeta."
           },
           {
             "term": "MeSH Terms",
             "note": "Medical subject headings; out of scope for HuMeta."
-          },
-          {
-            "term": "Nationally Representative Sample",
-            "note": "Not yet in HuMeta."
           },
           {
             "term": "Sampling Note",
@@ -285,6 +277,49 @@
         {
           "standard": "icpsr",
           "term": "Title",
+          "match": "exact"
+        }
+      ],
+      "module": "core"
+    },
+    {
+      "id": "resource.alternate_titles",
+      "label": "Alternate titles",
+      "obligation": "O",
+      "cardinality": "0..n",
+      "type": "text",
+      "definition": "Other names for the resource, such as an acronym or a project's short name.",
+      "datacite": "titles.title (titleType AlternativeTitle)",
+      "alignments": [
+        {
+          "standard": "datacite",
+          "term": "titles.title (titleType AlternativeTitle)",
+          "match": "exact"
+        },
+        {
+          "standard": "dcterms",
+          "term": "alternative",
+          "match": "exact"
+        },
+        {
+          "standard": "schemaorg",
+          "term": "alternateName",
+          "match": "exact"
+        },
+        {
+          "standard": "ddi",
+          "term": "altTitl",
+          "match": "exact"
+        },
+        {
+          "standard": "ddi_l",
+          "term": "r:Citation/r:AlternateTitle",
+          "match": "exact",
+          "status": "seeking_input"
+        },
+        {
+          "standard": "icpsr",
+          "term": "Alternate Titles",
           "match": "exact"
         }
       ],
@@ -808,7 +843,7 @@
       "obligation": "O",
       "cardinality": "0..n",
       "type": "related",
-      "definition": "Related publications, datasets, preregistrations, or instruments, with a DataCite relationType.",
+      "definition": "Related publications, datasets, preregistrations, data management plans, or instruments, with a DataCite relationType and, optionally, what the related resource is (a DataCite resourceTypeGeneral: StudyRegistration for a preregistration, OutputManagementPlan for a data management plan).",
       "datacite": "relatedIdentifiers",
       "alignments": [
         {
@@ -835,13 +870,14 @@
         {
           "standard": "icpsr",
           "term": "Preregistration",
-          "match": "related",
-          "note": "A related resource that is the study's preregistration."
+          "match": "close",
+          "note": "A related resource whose resource_type is StudyRegistration."
         },
         {
           "standard": "icpsr",
           "term": "Data Management Plan",
-          "match": "related"
+          "match": "close",
+          "note": "A related resource whose resource_type is OutputManagementPlan."
         },
         {
           "standard": "icpsr",
@@ -849,7 +885,18 @@
           "match": "related"
         }
       ],
-      "module": "core"
+      "module": "core",
+      "resource_types": [
+        "JournalArticle",
+        "Book",
+        "Dataset",
+        "Instrument",
+        "StudyRegistration",
+        "OutputManagementPlan",
+        "Software",
+        "Text",
+        "Other"
+      ]
     },
     {
       "id": "study.fields",
@@ -2229,6 +2276,23 @@
         {
           "standard": "icpsr",
           "term": "Smallest Geographic Unit",
+          "match": "exact"
+        }
+      ],
+      "module": "social_science"
+    },
+    {
+      "id": "social_science.nationally_representative",
+      "label": "Nationally representative sample",
+      "obligation": "O",
+      "cardinality": "0..1",
+      "type": "boolean",
+      "definition": "Whether the sample was designed, using probability sampling, to represent the whole population of a nation. True, false, or not recorded.",
+      "datacite": "descriptions (descriptionType Methods)",
+      "alignments": [
+        {
+          "standard": "icpsr",
+          "term": "Nationally Representative Sample",
           "match": "exact"
         }
       ],

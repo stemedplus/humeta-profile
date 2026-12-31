@@ -321,8 +321,8 @@ using that construct, measure, item and target.
 ### ICPSR Metadata Schema
 
 The ICPSR Metadata Schema (updated 2026-12-14) describes study-level
-metadata for data collections at ICPSR. 29 HuMeta elements align with it
-(12 exact, 7 close, 10 related), including five of ICPSR's eight required
+metadata for data collections at ICPSR. 31 HuMeta elements align with it
+(14 exact, 8 close, 9 related), including five of ICPSR's eight required
 elements: Title, Principal Investigators, Summary, Time Periods, and
 Geographic Coverage Areas. Of the other three, ICPSR assigns the Study Number
 and DOI, and Subject Terms come from ICPSR's own thesaurus; HuMeta keywords

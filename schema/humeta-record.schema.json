@@ -30,6 +30,13 @@
           "type": "string",
           "minLength": 1
         },
+        "alternate_titles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
         "creators": {
           "type": "array",
           "minItems": 1,
@@ -240,6 +247,20 @@
               },
               "relation": {
                 "type": "string"
+              },
+              "resource_type": {
+                "enum": [
+                  "JournalArticle",
+                  "Book",
+                  "Dataset",
+                  "Instrument",
+                  "StudyRegistration",
+                  "OutputManagementPlan",
+                  "Software",
+                  "Text",
+                  "Other",
+                  null
+                ]
               }
             }
           }
@@ -1195,6 +1216,12 @@
             "null"
           ],
           "format": "uri"
+        },
+        "nationally_representative": {
+          "type": [
+            "boolean",
+            "null"
+          ]
         }
       },
       "description": "Social Science module. Null or absent when the record does not use it."
