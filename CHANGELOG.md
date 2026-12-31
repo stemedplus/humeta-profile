@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+* **ICPSR Metadata Schema.** ICPSR (updated 2026-12-14) is a new aligned
+  standard: 29 elements align with it (12 exact, 7 close, 10 related), shown
+  in `elements.md` and `crosswalks/alignments.csv`. New generated file
+  `crosswalks/icpsr.csv` is a two-way crosswalk: every element's ICPSR match
+  or none, then the 16 ICPSR elements no HuMeta element matches, each with a
+  note.
+* **DDI-Lifecycle 3.3.** A new aligned standard for 22 elements, including
+  `study.constructs` with `c:Concept`. All DDI-Lifecycle alignments are marked
+  `seeking_input` pending review by people who work with DDI-Lifecycle.
+* No elements, vocabularies, or rules changed, so every draft.5 record stays
+  valid.
+
 ## 1.0.0-draft.5 (2026-12-11)
 
 * **Everything on stemedplus.** The profile, the HuMeta Portal, and the HuMeta
